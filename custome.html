@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Customized Interiors</title>
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+background:#f5f5f5;
+}
+
+header{
+color:#800080;
+background:white;
+padding:25px;
+text-align:center;
+}
+
+.container{
+max-width:1000px;
+margin:40px auto;
+background:white;
+padding:30px;
+border-radius:8px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+h2{
+color:#800080;
+}
+
+ul{
+line-height:1.8;
+}
+
+.btn{
+margin-top:20px;
+padding:12px 25px;
+background:#800080;
+color:white;
+border:none;
+cursor:pointer;
+border-radius:5px;
+text-decoration: none;
+}
+
+.btn:hover{
+background:#5e005e;
+text-decoration: none;
+}
+
+/* DEMO GALLERY */
+
+.demo-gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+.demo-card{
+background:white;
+border-radius:8px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+overflow:hidden;
+transition:0.3s;
+}
+
+.demo-card:hover{
+transform:translateY(-8px);
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+.demo-card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.demo-text{
+padding:15px;
+}
+
+.demo-text h3{
+margin:0 0 8px 0;
+color:#800080;
+}
+
+.demo-text p{
+font-size:14px;
+color:#555;
+line-height:1.4;
+}
+
+/* CONSULT BUTTON */
+
+.consult-btn{
+margin-top:10px;
+padding:10px 16px;
+background:#800080;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+text-decoration: none;
+}
+
+.consult-btn:hover{
+background:#5e005e;
+}/* NAVBAR */
+
+.navbar{
+background-color:#800080;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+}/* MENU */
+
+.nav-links{
+list-style:none;
+display:flex;
+gap:25px;
+align-items:center;
+}
+
+.nav-links li{
+position:relative;
+}
+
+.nav-links li a{
+text-decoration:none;
+color:white;
+font-size:16px;
+padding:8px 12px;
+display:inline-block;
+}
+
+.nav-links li a:hover{
+background:white;
+color:#800080;
+border-radius:5px;
+cursor:pointer;
+}
+/* DROPDOWN */
+
+.dropdown{
+ list-style: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color:white;
+  min-width: 155px;
+  display: none;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.dropdown li{
+padding:8px 20px;
+}
+
+.dropdown li a{
+color:black;
+}
+
+.dropdown li:hover{
+background:#800080;
+}
+
+/* SHOW DROPDOWN */
+
+.products:hover .dropdown{
+display:block;
+}
+
+</style>
+</head>
+
+<body>
+<!-- NAVBAR -->
+<nav class="navbar">
+
+    <div class="logo">
+    </div>
+
+    <ul class="nav-links">
+
+        <li><a href="index.html">Home</a></li>
+
+        <li class="products">
+            <a href="#">Designs</a>
+
+            <ul class="dropdown">
+                <li><a href="kitchen.html">Kitchen</a></li>
+                <li><a href="Bedroom.html">Bed Room</a></li>
+                <li><a href="living.html">Living Room</a></li>
+                <li><a href="dining.html">Dining Room</a></li>
+                <li><a href="decor.html">Decorative Items</a></li>
+            </ul>
+
+        </li>
+
+        <li><a href="custome.html">Customized Design</a></li>
+        <li><a href="services.html">services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+
+        <li>
+            <a href="index.html#loginBox" class="loginbutton">Login</a>
+        </li>
+
+    </ul>
+</nav>
+<header>
+<h1>Customized Interior Designs</h1>
+</header>
+
+<div class="container">
+
+<p>
+We create interiors tailored to your lifestyle, space, and preferences.
+Our designers help transform your ideas into beautiful and functional
+living spaces.
+</p>
+
+<h2>What We Customize</h2>
+
+<ul>
+<li>Kitchen Layout & Storage Design</li>
+<li>Bedroom Furniture & Lighting</li>
+<li>Living Room Furniture Planning</li>
+<li>Color Themes & Material Selection</li>
+<li>Decor & Space Optimization</li>
+</ul>
+
+<a href="contact.html" class="consult-btn">Book Consultation</a>
+
+<h2>Sample Customized Designs</h2>
+
+<div class="demo-gallery">
+
+<div class="demo-card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4UJj5VIGQZ9EbbM3sWXKrwY2Swfgewp0DvQ&s">
+<div class="demo-text">
+<h3>Customized Kitchen</h3>
+<p>Designed with smart storage and stylish cabinets.</p>
+<a href="contact.html" class="consult-btn">Book Consultation</a>
+
+</div>
+</div>
+
+<div class="demo-card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUxfdXezHsnE1v79Cee7JT8iG-lFL74B_ZIw&s">
+<div class="demo-text">
+<h3>Customized Bedroom</h3>
+<p>Elegant bedroom interiors tailored for comfort.</p>
+<a href="contact.html" class="consult-btn">Book Consultation</a>
+
+</div>
+</div>
+
+<div class="demo-card">
+<img src="https://media.designcafe.com/wp-content/uploads/2020/08/11193522/living-room-decor-ideas.jpg">
+<div class="demo-text">
+<h3>Personalized Living Room</h3>
+<p>Modern living space designed with style and function.</p>
+<a href="contact.html" class="consult-btn">Book Consultation</a>
+
+</div>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

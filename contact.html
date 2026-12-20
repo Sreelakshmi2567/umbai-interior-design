@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact Us</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#f5f5f5;
+}
+
+/* HEADER */
+
+header{
+color:#800080;
+background:white;
+text-align:center;
+padding:20px;
+}
+
+/* CONTACT CONTAINER */
+
+.contact-container{
+max-width:900px;
+margin:40px auto;
+display:flex;
+gap:40px;
+flex-wrap:wrap;
+}
+
+/* DESIGNER INFO */
+
+.designer-info{
+flex:1;
+background:white;
+padding:25px;
+border-radius:8px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.designer-info h2{
+color:#800080;
+}
+
+/* CONTACT FORM */
+
+.contact-form{
+flex:1;
+background:white;
+padding:25px;
+border-radius:8px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+input, textarea{
+width:100%;
+padding:10px;
+margin-top:10px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+textarea{
+height:120px;
+resize:none;
+}
+
+button{
+margin-top:15px;
+padding:12px;
+width:100%;
+background:#800080;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#5e005e;
+}/* NAVBAR */
+
+.navbar{
+background-color:#800080;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+}/* MENU */
+
+.nav-links{
+list-style:none;
+display:flex;
+gap:25px;
+align-items:center;
+}
+
+.nav-links li{
+position:relative;
+}
+
+.nav-links li a{
+text-decoration:none;
+color:white;
+font-size:16px;
+padding:8px 12px;
+display:inline-block;
+}
+
+.nav-links li a:hover{
+background:white;
+color:#800080;
+border-radius:5px;
+cursor:pointer;
+}
+/* DROPDOWN */
+
+.dropdown{
+ list-style: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color:white;
+  min-width: 155px;
+  display: none;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.dropdown li{
+padding:8px 20px;
+}
+
+.dropdown li a{
+color:black;
+}
+
+.dropdown li:hover{
+background:#800080;
+}
+
+/* SHOW DROPDOWN */
+
+.products:hover .dropdown{
+display:block;
+}
+
+</style>
+
+</head>
+
+<body>
+    <!-- NAVBAR -->
+<nav class="navbar">
+
+    <div class="logo">
+    </div>
+
+    <ul class="nav-links">
+
+        <li><a href="index.html">Home</a></li>
+
+        <li class="products">
+            <a href="#">Designs</a>
+
+            <ul class="dropdown">
+                <li><a href="kitchen.html">Kitchen</a></li>
+                <li><a href="Bedroom.html">Bed Room</a></li>
+                <li><a href="living.html">Living Room</a></li>
+                <li><a href="dining.html">Dining Room</a></li>
+                <li><a href="decor.html">Decorative Items</a></li>
+            </ul>
+
+        </li>
+
+        <li><a href="custome.html">Customized Design</a></li>
+        <li><a href="services.html">services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+
+        <li>
+            <a href="index.html#loginBox" class="loginbutton">Login</a>
+        </li>
+
+    </ul>
+</nav>
+
+<header>
+<h1>Contact Our Designers</h1>
+</header>
+
+<div class="contact-container">
+
+<div class="designer-info">
+
+<h2>Designer Details</h2>
+
+<p><strong>Company:</strong> Umbaui Interiors</p>
+
+<p><strong>Lead Designer:</strong> John Designer</p>
+
+<p><strong>Email:</strong> umbaui@gmail.com</p>
+
+<p><strong>Phone:</strong> +91 9876543210</p>
+
+<p><strong>Location:</strong> Bangalore, India</p>
+
+<p>
+Our team specializes in modern interior designs
+for kitchens, bedrooms, living rooms, and complete
+home interiors.
+</p>
+
+</div>
+
+<div class="contact-form">
+
+<h2>Contact Designer</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<input type="text" placeholder="Phone Number">
+
+<textarea placeholder="Tell us about your interior project"></textarea>
+
+<button type="submit">Send Request</button>
+
+</form>
+
+</div>
+
+</div>
+
+</body>
+</html>

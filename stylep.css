@@ -1,0 +1,310 @@
+/* CSS Variables for maintainability */
+:root {
+    --primary:#800080;
+    --primary-dark:#5e005e;
+    --text-light:#ffffff;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Times New Roman', Times, serif;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+font-size:22px;
+font-weight:bold;
+color:white;
+}
+
+
+/* NAVBAR */
+
+.navbar{
+background-color:#800080;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+}
+
+/* MENU */
+
+.nav-links{
+list-style:none;
+display:flex;
+gap:25px;
+align-items:center;
+}
+
+.nav-links li{
+position:relative;
+}
+
+.nav-links li a{
+text-decoration:none;
+color:white;
+font-size:16px;
+padding:8px 12px;
+display:inline-block;
+}
+
+.nav-links li a:hover{
+background:white;
+color:#800080;
+border-radius:5px;
+cursor:pointer;
+}
+/* DROPDOWN */
+
+.dropdown{
+ list-style: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color:white;
+  min-width: 155px;
+  display: none;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.dropdown li{
+padding:8px 20px;
+}
+
+.dropdown li a{
+color:black;
+}
+
+.dropdown li:hover{
+background:#800080;
+}
+
+/* SHOW DROPDOWN */
+
+.products:hover .dropdown{
+display:block;
+}
+
+/* HERO SECTION */
+
+.hero{
+height:80vh;
+background:url("https://media.designcafe.com/wp-content/uploads/2020/08/11193522/living-room-decor-ideas.jpg")center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+
+.hero-content{
+background:rgba(255,255,255,0.85);
+padding:40px;
+max-width:500px;
+align-items:center;
+}
+
+.hero h1{
+font-size:45px;
+margin-bottom:15px;
+}
+
+.hero p{
+margin-bottom:20px;
+font-size:18px;
+}
+
+.shop-btn{
+padding:12px 30px;
+background:#800080;
+color:white;
+border:none;
+cursor:pointer;
+font-size:16px;
+}
+
+
+.shop-btn:hover{
+background:#5e005e;
+}
+.room-section{
+padding:60px;
+text-align:center;
+background:#f7f7f7;
+}
+
+.room-section h2{
+margin-bottom:30px;
+font-size:28px;
+}
+
+.room-gallery{
+display:flex;
+gap:20px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.room-gallery img{
+width:300px;
+height:200px;
+object-fit:cover;
+border-radius:8px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+/* FORM OVERLAY (CENTER SCREEN) */
+
+.form-container{
+display:none;              /* hidden initially */
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.4);   /* dark background overlay */
+
+justify-content:center;
+align-items:center;
+z-index:1000;
+}
+
+
+/* Responsive layout */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .nav-links {
+        flex-direction: column;
+        width: 100%;
+    }
+    .nav-links li {
+        width: 100%;
+    }
+    .nav-links li a {
+        display: block;
+        width: 100%;
+    }
+    .hero {
+        height: 50vh;
+    }
+    .login-form, .register-form {
+        width: 90%;
+    }
+}
+
+/* Error message styling */
+.error-msg {
+    color: #d02128;
+    margin-top: 5px;
+    font-size: 0.9em;
+}
+
+/* Hero background image fallback */
+.hero-bg-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.login-form,
+.register-form{
+width:320px;
+padding:30px;
+border-radius:8px;
+background:white;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+
+/* FORM TITLE */
+
+.login-form h2,
+.register-form h2{
+text-align:center;
+margin-bottom:20px;
+}
+
+
+/* INPUT FIELDS */
+
+.login-form input,
+.register-form input{
+width:100%;
+padding:10px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:4px;
+}
+
+
+/* BUTTON */
+
+.login-form button,
+.register-form button{
+width:100%;
+padding:10px;
+background:#800080;
+color:white;
+border:none;
+border-radius:4px;
+cursor:pointer;
+}
+
+.login-form button:hover,
+.register-form button:hover{
+background:#5e005e;
+}
+
+
+/* REGISTER / LOGIN LINK */
+
+.register-link{
+text-align:center;
+margin-top:10px;
+font-size:14px;
+}
+
+.register-link a{
+color:#800080;
+text-decoration:none;
+font-weight:bold;
+}
+
+.register-link a:hover{
+text-decoration:underline;
+}
+/* ABOUT */
+
+.about{
+padding:60px;
+text-align:center;
+background:#f7f7f7;
+}
+
+.about h2{
+margin-bottom:20px;
+}
+
+/* FOOTER */
+
+.footer{
+background:#222;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+.footer-links a{
+color:white;
+margin:0 10px;
+text-decoration:none;
+}

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Our Services</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#f5f5f5;
+}
+
+header{
+color:#800080;
+background:white;
+text-align:center;
+padding:20px;
+}
+
+.services{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+padding:50px;
+}
+
+.service-card{
+width:260px;
+background:white;
+padding:25px;
+border-radius:8px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+text-align:center;
+transition:0.3s;
+}
+
+.service-card:hover{
+transform:translateY(-8px);
+}
+
+.service-card h3{
+color:#800080;
+}
+/* NAVBAR */
+
+.navbar{
+background-color:#800080;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+}/* MENU */
+
+.nav-links{
+list-style:none;
+display:flex;
+gap:25px;
+align-items:center;
+}
+
+.nav-links li{
+position:relative;
+}
+
+.nav-links li a{
+text-decoration:none;
+color:white;
+font-size:16px;
+padding:8px 12px;
+display:inline-block;
+}
+
+.nav-links li a:hover{
+background:white;
+color:#800080;
+border-radius:5px;
+cursor:pointer;
+}
+/* DROPDOWN */
+
+.dropdown{
+ list-style: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color:white;
+  min-width: 155px;
+  display: none;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.dropdown li{
+padding:8px 20px;
+}
+
+.dropdown li a{
+color:black;
+}
+
+.dropdown li:hover{
+background:#800080;
+}
+
+/* SHOW DROPDOWN */
+
+.products:hover .dropdown{
+display:block;
+}
+</style>
+
+</head>
+
+<body>
+<!-- NAVBAR -->
+<nav class="navbar">
+
+    <div class="logo">
+    </div>
+
+    <ul class="nav-links">
+
+        <li><a href="index.html">Home</a></li>
+
+        <li class="products">
+            <a href="#">Designs</a>
+
+            <ul class="dropdown">
+                <li><a href="kitchen.html">Kitchen</a></li>
+                <li><a href="Bedroom.html">Bed Room</a></li>
+                <li><a href="living.html">Living Room</a></li>
+                <li><a href="dining.html">Dining Room</a></li>
+                <li><a href="decor.html">Decorative Items</a></li>
+            </ul>
+
+        </li>
+
+        <li><a href="custome.html">Customized Design</a></li>
+        <li><a href="services.html">services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+
+        <li>
+            <a href="index.html#loginBox" class="loginbutton">Login</a>
+        </li>
+
+    </ul>
+</nav>
+<header>
+<h1>Our Interior Design Services</h1>
+</header>
+
+<section class="services">
+
+<div class="service-card">
+<h3>Kitchen Design</h3>
+<p>
+Modern modular kitchens designed for
+style, functionality, and smart storage.
+</p>
+</div>
+
+<div class="service-card">
+<h3>Bedroom Interiors</h3>
+<p>
+Elegant bedroom interiors with comfortable
+layouts and modern furniture.
+</p>
+</div>
+
+<div class="service-card">
+<h3>Living Room Design</h3>
+<p>
+Stylish living room interiors with perfect
+lighting and décor combinations.
+</p>
+</div>
+
+<div class="service-card">
+<h3>Dining Area Design</h3>
+<p>
+Beautiful dining spaces designed for
+family gatherings and comfort.
+</p>
+</div>
+
+<div class="service-card">
+<h3>Custom Interior Design</h3>
+<p>
+Fully customized interior design solutions
+tailored to your home and lifestyle.
+</p>
+</div>
+
+</section>
+
+</body>
+</html>

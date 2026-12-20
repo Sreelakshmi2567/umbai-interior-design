@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Umbaui - Interior Design</title>
+<link rel="stylesheet" href="stylep.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+
+<div class="logo">
+</div>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+
+<li class="products">
+<a href="#">Designs</a>
+
+<ul class="dropdown">
+<li><a href="kitchen.html">Kitchen</a></li>
+<li><a href="Bedroom.html">Bed Room</a></li>
+<li><a href="living.html">Living Room</a></li>
+<li><a href="dining.html">Dining Room</a></li>
+<li><a href="decor.html">Decorative Items</a></li>
+</ul>
+
+</li>
+
+<li><a href="custome.html">Customized Design</a></li>
+<li><a href="services.html">services</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+<li>
+<a href="#loginBox" class="loginbutton" onclick="openLogin(); return false;">Login</a>
+</li>
+
+</ul>
+</nav>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Naturally Made <br> for Living</h1>
+
+<p>
+Thoughtfully crafted textiles that bring warmth,
+texture and elegance into every room.
+</p>
+<a href="kitchen.html">
+<button class="shop-btn">Explore Designs</button>
+</a>
+</div>
+
+</section>
+
+
+
+<!-- LOGIN FORM -->
+
+<section class="form-container" id="loginBox">
+
+<form class="login-form" onsubmit="return loginValidation()">
+
+<h2>Login</h2>
+
+<input type="email" id="loginEmail" placeholder="Email" required>
+<input type="password" id="loginPassword" placeholder="Password" required>
+
+<button type="submit">Login</button>
+
+<p class="register-link">
+Don't have an account?
+<a href="pr.html" onclick="openRegister(); return false;">Register</a>
+</p>
+
+</form>
+
+</section>
+
+
+<!-- REGISTER FORM -->
+
+<section class="form-container" id="registerBox">
+
+<form class="register-form" onsubmit="return registerValidation()">
+
+<h2>Register</h2>
+
+<input type="text" id="regName" placeholder="Full Name" required>
+<input type="email" id="regEmail" placeholder="Email" required>
+<input type="password" id="regPassword" placeholder="Password" required>
+<input type="password" id="regConfirm" placeholder="Confirm Password" required>
+
+<button type="submit">Register</button>
+
+<p class="register-link">
+Already have an account?
+<a href="#" onclick="openLogin(); return false;">Login</a>
+</p>
+
+</form>
+
+</section>
+
+
+
+<!-- ABOUT -->
+
+<section class="about">
+
+<h2>About Umbaui</h2>
+
+<p>
+Umbaui creates modern home décor inspired by natural materials,
+warm textures and Scandinavian minimal design. Our products
+transform everyday homes into stylish and comfortable spaces.
+</p>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+<p>© 2025 Umbaui</p>
+
+<div class="footer-links">
+<a href="#">Shop</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+<a href="#">Instagram</a>
+</div>
+
+</footer>
+
+
+<script>
+
+/* form switching */
+
+function openLogin(){
+document.getElementById("loginBox").style.display="flex";
+document.getElementById("registerBox").style.display="none";
+}
+
+if(window.location.hash === "#loginBox"){
+openLogin();
+}
+
+function openRegister(){
+document.getElementById("loginBox").style.display="none";
+document.getElementById("registerBox").style.display="flex";
+}
+
+
+/* email validation pattern */
+
+const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+
+/* login validation */
+function loginValidation(){
+
+let email = document.getElementById("loginEmail").value;
+let password = document.getElementById("loginPassword").value;
+
+if(email === "" || password === ""){
+alert("Please fill all fields");
+return false;
+}
+
+if(!emailPattern.test(email)){
+alert("Invalid email format");
+return false;
+}
+
+alert("Login Successful");
+
+/* go to home page */
+window.location.href = "index.html";
+
+return false;
+}
+
+
+
+/* register validation */
+
+function registerValidation(){
+
+let name = document.getElementById("regName").value;
+let email = document.getElementById("regEmail").value;
+let password = document.getElementById("regPassword").value;
+let confirm = document.getElementById("regConfirm").value;
+
+if(name === "" || email === "" || password === "" || confirm === ""){
+alert("All fields are mandatory");
+return false;
+}
+
+if(!emailPattern.test(email)){
+alert("Invalid email format");
+return false;
+}
+
+if(password.length < 6){
+alert("Password must be at least 6 characters");
+return false;
+}
+
+if(password !== confirm){
+alert("Passwords do not match");
+return false;
+}
+
+alert("Registration Successful");
+openLogin();
+
+return false;
+}
+
+</script>
+
+</body>
+</html>
